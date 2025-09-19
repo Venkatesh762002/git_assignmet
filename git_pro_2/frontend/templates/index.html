@@ -1,0 +1,39 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To-Do Page</title>
+    </head>
+    <body>
+        <form action="/submit" method="POST">
+            <label for="item_name">Item Name :</label>
+            <input type="text" name="item_name" id="item_name">
+            <br>
+            <br>
+            <label for="item_des">Item Description :</label>
+            <input type="text" name="item_des" id="item_des">
+            <br>
+            <br>
+            <label for="item_id">Item Id</label>
+            <input type="text" name="item_id" id="item_id">
+            <br>
+            <br>
+            <label for="item_uuid">Item UUId</label>
+            <input type="text" name="item_uuid" id="item_uuid">
+            <br>
+            <br>
+            <label for="item_hash">Item Hash</label>
+            <input type="text" name="item_hash" id="item_hash">
+            <br>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+    <style>
+        body{
+            text-align:center;
+            background-color:cyan;
+        }
+    </style>
+    </html>
