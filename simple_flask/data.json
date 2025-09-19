@@ -1,0 +1,10 @@
+]
+    {"id":1 , "name": "venkat", "role":"devops engineer"},
+    {"id":2 , "name": "sandy", "role": "developer"},
+    {"id":3 , "name": "mandy", "role" : "system admin"},
+    {"id" :4, "name": "karan", "role": "cyber security"},
+    {"id":5 , "name" : "saran" , "role": "full-stack developer"},
+    {"id":6 , "name": "maaran", "role": "cloud engineer"},
+    {"id":7, "name":"hanif", "role": "platform engineer"},
+    {"id":8,"name":"muthu", "role":"software engineer"}
+]
