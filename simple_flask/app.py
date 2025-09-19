@@ -3,7 +3,7 @@ import os
 import json
 DATA_FILE="data.json"
 
-app=Flask(__name__)
+app = Flask(__name__)
 
 @app.route('/api')
 def api():
